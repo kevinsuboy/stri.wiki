@@ -10,3 +10,4 @@ Bonus: Workout Comments
 Bonus: Social Feed
 
 ## Schema
+[[Schema Page|Schema]]
