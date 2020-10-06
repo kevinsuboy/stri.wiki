@@ -1,6 +1,6 @@
 # Welcome to the stri wiki!
 
-# MVP
+## MVP
 Creating Routes
 Saving Workouts
 Workout Feed
@@ -9,4 +9,4 @@ Bonus: Friends
 Bonus: Workout Comments
 Bonus: Social Feed
 
-# Schema
+## Schema
