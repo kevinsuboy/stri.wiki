@@ -4,5 +4,5 @@
 * [[MVPs|MVPs]]
 * [[Database Schema|Database Schema]]
 * [[Sample State|Sample State]]
-* [[Frontend Routes|Frontend]]
-* [[Backend Routes|Backend]]
+* [[Frontend Routes|Frontend Routes]]
+* [[Backend Routes|Backend Routes]]
