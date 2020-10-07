@@ -3,6 +3,6 @@
 ## Design Documents
 * [[MVPs|MVPs]]
 * [[Database Schema|Schema]]
-* [[Sample State|Schema]]
-* [[Frontend Routes|Schema]]
-* [[Backend Routes|Schema]]
+* [[Sample State|Sample State]]
+* [[Frontend Routes|Frontend]]
+* [[Backend Routes|Backend]]
