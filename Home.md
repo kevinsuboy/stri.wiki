@@ -1,7 +1,8 @@
 # Welcome to the stri wiki!
 
-## MVP
-[[MVP Page|MVPs]]
-
-## Schema
-[[Schema Page|Schema]]
+## Design Documents
+* [[MVPs|MVPs]]
+* [[Database Schema|Schema]]
+* [[Sample State|Schema]]
+* [[Frontend Routes|Schema]]
+* [[Backend Routes|Schema]]
