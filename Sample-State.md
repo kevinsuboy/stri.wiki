@@ -13,7 +13,7 @@
                 username: "Michael Phelps",
                 email: "iluvweed@swimslikedolphin.com"
             }
-        }
+        },
         routes: {
             1: {
                 id: 1,
@@ -22,7 +22,7 @@
                 distance: 100.00,
                 user_id: 1
             }
-        }
+        },
         workouts: {
             1: {
                 id: 1,
@@ -36,7 +36,7 @@
                 route_id: 1
             }
         }
-    }
+    },
     ui: {
         loading: true/false
     },
