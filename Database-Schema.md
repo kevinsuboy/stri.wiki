@@ -21,7 +21,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## workouts
+## activities
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
