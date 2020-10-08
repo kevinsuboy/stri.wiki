@@ -21,10 +21,10 @@
 * ```PATCH``` /api/routes/:id - edits a route
 * ```DELETE``` /api/routes/:id - deletes a route
 
-### ```workouts```
-* ```GET``` /api/users/:user_id/workouts - gets all workouts by user
-* ```GET``` /api/workouts - gets all workouts
-* ```GET``` /api/workouts/:id - gets a workout
-* ```POST``` /api/workouts - creates a workout
-* ```PATCH``` /api/workouts/:id - edits a workout
-* ```DELETE``` /api/workouts/:id - deletes a workout
+### ```activities```
+* ```GET``` /api/users/:user_id/activities - gets all activities by user
+* ```GET``` /api/activities - gets all activities
+* ```GET``` /api/activities/:id - gets a activity
+* ```POST``` /api/activities - creates a activity
+* ```PATCH``` /api/activities/:id - edits a activity
+* ```DELETE``` /api/activities/:id - deletes a activity
