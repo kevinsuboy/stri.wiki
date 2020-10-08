@@ -14,10 +14,13 @@
   * SessionForm
 * ```/signup```
   * NewUserForm
+* ```/dashboard```
+  * ActivitiesIndex
+  * UserPreview
 
 #### ```users```
 * ```/users/:userId```
-  * UserComponent
+  * UserProfileComponent
 
 #### ```routes```
 * ```/routes```
@@ -28,14 +31,14 @@
 * ```/routes/:routeId/edit```
   * EditRouteForm
 
-#### ```workouts```
-* ```/workouts```
-  * WorkoutIndex
-    * WorkoutIndexItem
-* ```/workouts/:workoutId```
-  * WorkoutDetails
-* ```/workouts/new```
-  * NewWorkoutForm
-* ```/workouts/:workoutId/edit```
+#### ```activities```
+* ```/activities```
+  * ActivityIndex
+    * ActivityIndexItem
+* ```/activities/:activitiesId```
+  * ActivityDetails
+* ```/activities/new```
+  * NewActivityForm
+* ```/activities/:activityId/edit```
   * EditWorkoutForm
 
