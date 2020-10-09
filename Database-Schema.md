@@ -25,6 +25,7 @@
 | updated_at  | datetime  | not null              |
 * index on ```name```
 * index on ```user_id, unique: true```, route can only have one creator
+  * foreign key ```user_id``` references table ```user```
 
 ## ```activities```
 | column name | data type | details               |
@@ -41,5 +42,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * index on ```user_id```
+  * foreign key ```user_id``` references table ```user```
 * index on ```route_id```
+  * foreign key ```route_id``` references table ```route```
 
