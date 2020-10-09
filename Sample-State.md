@@ -20,10 +20,10 @@
                 name: "Morning Jog",
                 description: "Very easy",
                 distance: 100.00,
-                user_id: 1
+                userId: 1
             }
         },
-        workouts: {
+        activities: {
             1: {
                 id: 1,
                 sport: "Running",
@@ -32,8 +32,8 @@
                 distance: 120.00,
                 date: 09-07-00,
                 duration: 00:56,
-                user_id: 2,
-                route_id: 1
+                userId: 2,
+                routeId: 1
             }
         }
     },
