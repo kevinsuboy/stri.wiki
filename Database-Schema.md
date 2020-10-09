@@ -1,5 +1,5 @@
 # Postgres Database Schema
-## users
+## ```users```
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
 | id                    | integer   | not null, primary key     |
@@ -9,8 +9,11 @@
 | session_token         | string    | not null, indexed, unique |
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
+* index on ```username, unique: true```
+* index on ```email, unique: true```
+* index on ```session_token, unique: true```
 
-## routes
+## ```routes```
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -20,8 +23,10 @@
 | user_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* index on ```name```
+* index on ```user_id, unique: true```, route can only have one creator
 
-## activities
+## ```activities```
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -35,4 +40,6 @@
 | route_id    | integer   | optional, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* index on ```user_id```
+* index on ```route_id```
 
